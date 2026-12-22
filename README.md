@@ -1,16 +1,21 @@
-[![arckhe-fantigravity — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fantigravity/guia/)
-
 # arckhe-fantigravity — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-fantigravity](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fantigravity/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-fantigravity/guia/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-fantigravity/guia/](https://linnoff88-dev.github.io/arckhe-fantigravity/guia/)
 
-## Navegação
+## O que há neste repositório
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-fantigravity/guia/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-fantigravity)
+- `guia`
+
+## Na mesma família (N2)
+
+Outros projetos do núcleo **N2** — Produção de vídeo — fábricas, motores e pipelines:
+
+- [magi2](https://linnoff88-dev.github.io/arckhe-magi2/guia/)
+- [microdramas-auto](https://linnoff88-dev.github.io/arckhe-microdramas-auto/guia/)
+- [formacao-cinema-ia-fabrica-v72](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-fabrica-v72/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-fantigravity](https://github.com/linnoff88-dev/arckhe-fantigravity)
+ARCKHÉ AI · [arckhe-fantigravity](https://github.com/linnoff88-dev/arckhe-fantigravity)
